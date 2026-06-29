@@ -1,0 +1,3 @@
+Version Control is the practice of managing and tracking the changes of files overtime.
+In collaborations, version control can help keep track of updates made to the files by collaborators.
+Collaborators will be able to create branches inside the file and notify other collaborators.
